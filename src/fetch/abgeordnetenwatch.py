@@ -88,6 +88,11 @@ def _period_id_for(period: int) -> int:
 def get_session() -> requests.Session:
     """Create a requests session with retry strategy."""
     session = requests.Session()
+    # Generic client UAs get 403 from the API's CDN (Bunny Shield) on CI runners.
+    session.headers["User-Agent"] = (
+        "parlascanned/0.1 (+https://parlascanned.vercel.app/; "
+        "https://github.com/RobKuebler/parlascanned)"
+    )
     retry_strategy = Retry(
         total=5,  # 5 attempts in total
         backoff_factor=1,  # wait 1s, 2s, 4s, 8s, 16s
