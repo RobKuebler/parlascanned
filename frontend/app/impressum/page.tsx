@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Impressum – Parlascanned",
   description: "Impressum und rechtliche Angaben zu Parlascanned",
+  robots: { index: false, follow: false },
 };
 
 function FactBlock({
@@ -116,7 +117,7 @@ export default function ImpressumPage() {
             color: "var(--color-description)",
           }}
         >
-          Angaben gemäß § 5 TMG
+          Angaben gemäß § 5 DDG
         </p>
       </div>
 
@@ -173,23 +174,10 @@ export default function ImpressumPage() {
             style={{
               fontSize: "var(--t-body)",
               color: "var(--color-description)",
-              marginBottom: "var(--sp-xs)",
             }}
           >
             Keine Teilnahme an Verbraucherstreitschlichtung.
           </p>
-          <a
-            href="https://ec.europa.eu/consumers/odr/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className={linkClass}
-            style={{
-              fontSize: "var(--t-small)",
-              color: "var(--color-purple)",
-            }}
-          >
-            EU-Streitschlichtungsplattform →
-          </a>
         </FactBlock>
       </div>
 
@@ -212,9 +200,9 @@ export default function ImpressumPage() {
       >
         <LegalSection title="Haftung für Inhalte">
           <p>
-            Als Diensteanbieter bin ich gemäß § 7 Abs. 1 TMG für eigene Inhalte
+            Als Diensteanbieter bin ich gemäß § 7 Abs. 1 DDG für eigene Inhalte
             auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich. Nach
-            §§ 8 bis 10 TMG bin ich als Diensteanbieter jedoch nicht
+            §§ 8 bis 10 DDG bin ich als Diensteanbieter jedoch nicht
             verpflichtet, übermittelte oder gespeicherte fremde Informationen zu
             überwachen oder nach Umständen zu forschen, die auf eine
             rechtswidrige Tätigkeit hinweisen. Verpflichtungen zur Entfernung
