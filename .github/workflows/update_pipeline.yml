@@ -61,4 +61,8 @@ jobs:
             fi
             git commit -m "data: aktualisiere Daten $(date -u +%Y-%m-%d)${suffix}"
           fi
-          git pull --rebase && git push
+          # The other update workflow may push between our pull and push.
+          for _ in 1 2 3; do
+            git pull --rebase && git push && exit 0
+          done
+          exit 1
