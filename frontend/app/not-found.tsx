@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Footer } from "@/components/ui/Footer";
 import { piazzolla } from "@/lib/fonts";
 
 export default function NotFound() {
@@ -35,6 +36,7 @@ export default function NotFound() {
       >
         ← Zurück zur Startseite
       </Link>
+      <Footer />
     </div>
   );
 }

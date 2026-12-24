@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Footer } from "@/components/ui/Footer";
 
 export const metadata: Metadata = {
   title: "Impressum – Parlascanned",
@@ -198,19 +199,24 @@ export default function ImpressumPage() {
           gap: "var(--sp-lg)",
         }}
       >
+        <LegalSection title="Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV">
+          <p>Robert Kübler</p>
+          <p>Horstdyk 53</p>
+          <p>47803 Krefeld</p>
+        </LegalSection>
+
         <LegalSection title="Haftung für Inhalte">
           <p>
-            Als Diensteanbieter bin ich gemäß § 7 Abs. 1 DDG für eigene Inhalte
-            auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich. Nach
-            §§ 8 bis 10 DDG bin ich als Diensteanbieter jedoch nicht
-            verpflichtet, übermittelte oder gespeicherte fremde Informationen zu
-            überwachen oder nach Umständen zu forschen, die auf eine
-            rechtswidrige Tätigkeit hinweisen. Verpflichtungen zur Entfernung
-            oder Sperrung der Nutzung von Informationen nach den allgemeinen
-            Gesetzen bleiben hiervon unberührt. Eine diesbezügliche Haftung ist
-            jedoch erst ab dem Zeitpunkt der Kenntnis einer konkreten
-            Rechtsverletzung möglich. Bei Bekanntwerden von entsprechenden
-            Rechtsverletzungen werde ich diese Inhalte umgehend entfernen.
+            Als Diensteanbieter bin ich für eigene Inhalte auf diesen Seiten
+            nach den allgemeinen Gesetzen verantwortlich. Eine Verpflichtung zur
+            Überwachung übermittelter oder gespeicherter fremder Informationen
+            besteht nicht (Art. 8 Abs. 1 der Verordnung (EU) 2022/2065).
+            Verpflichtungen zur Entfernung oder Sperrung der Nutzung von
+            Informationen nach den allgemeinen Gesetzen bleiben hiervon
+            unberührt. Eine diesbezügliche Haftung ist erst ab dem Zeitpunkt der
+            Kenntnis einer konkreten Rechtsverletzung möglich. Bei Bekanntwerden
+            entsprechender Rechtsverletzungen entferne ich diese Inhalte
+            umgehend.
           </p>
         </LegalSection>
 
@@ -263,6 +269,7 @@ export default function ImpressumPage() {
           </p>
         </LegalSection>
       </div>
+      <Footer />
     </div>
   );
 }

@@ -22,7 +22,7 @@ export function Footer() {
           <span>
             {t.ui.footer_by}{" "}
             <a
-              href="https://robkuebler.github.io"
+              href="https://robert-kuebler.de"
               className="transition-colors duration-150 hover:text-[var(--color-navy)]"
               style={{ color: "var(--color-muted)" }}
             >
@@ -54,6 +54,14 @@ export function Footer() {
             style={{ color: "var(--color-muted)" }}
           >
             Impressum
+          </a>
+          <Dot />
+          <a
+            href="https://robert-kuebler.de/datenschutz.html#parlascanned"
+            className="transition-colors duration-150 hover:text-[var(--color-navy)]"
+            style={{ color: "var(--color-muted)" }}
+          >
+            Datenschutz
           </a>
         </div>
         <div className="flex flex-wrap justify-center items-center gap-x-2 gap-y-1">
